@@ -17,11 +17,12 @@ Welcome to Knitflix, a responsive Angular application that lets users browse mov
 🌈 Responsive design with Angular Material
 
 ## 🛠️ Technologies Used
-- Frontend	Backend (Hosted on Heroku)
-- Angular	Node.js + Express
-- Angular Material	MongoDB (via Mongoose)
-- TypeScript	JWT Authentication
-- RxJS	CORS-enabled REST API
+| Frontend | Backend |
+| --- | --- |
+| Angular	| Node.js + Express |
+| Angular Material |	MongoDB (via Mongoose) |
+| TypeScript |	JWT Authentication |
+| RxJS	| CORS-enabled REST API |
 
 ## 📦 Installation & Setup
 1. Clone the Repository
